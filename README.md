@@ -1,7 +1,7 @@
 # Hi, I'm Kun Li (`@vikenlep`)
 
 **AutoCAD Drafting & Automation Engineer** | **AI Visual Production & Programmatic Motion Designer**  
-Chongqing, China (UTC+8, Flexible US/EU Overlap) · Live Portfolio: **[https://kunlib.app](https://kunlib.app)** · Contact: **`vikenlep64@gmail.com`**
+Chongqing, China (UTC+8, Flexible US/EU Overlap) · Live Portfolio: **[https://vikenlep.github.io](https://vikenlep.github.io)** · Contact: **`vikenlep64@gmail.com`**
 
 ---
 
@@ -25,4 +25,4 @@ Chongqing, China (UTC+8, Flexible US/EU Overlap) · Live Portfolio: **[https://k
 ### Work With Me
 
 Available for freelance contracts on **Upwork** and **Fiverr**, or direct technical inquiries via **`vikenlep64@gmail.com`**.  
-Visit **[https://kunlib.app](https://kunlib.app)** for side-by-side CAD comparisons, motion reels, and downloadable PDF resumes.
+Visit **[https://vikenlep.github.io](https://vikenlep.github.io)** for side-by-side CAD comparisons, motion reels, and downloadable PDF resumes.
